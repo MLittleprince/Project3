@@ -1,0 +1,1 @@
+/usr/bin/c++ -O3 -DNDEBUG CMakeFiles/std_sort.dir/std_sort.cpp.o CMakeFiles/std_sort.dir/utils.cpp.o -o std_sort  -ltbb 

@@ -1,0 +1,1 @@
+/usr/bin/c++ -O3 -DNDEBUG CMakeFiles/quicksort_sequential.dir/sequential.cpp.o CMakeFiles/quicksort_sequential.dir/__/utils.cpp.o -o quicksort_sequential 

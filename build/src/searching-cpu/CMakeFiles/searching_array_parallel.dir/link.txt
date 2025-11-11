@@ -1,0 +1,1 @@
+/usr/bin/c++ -O3 -DNDEBUG CMakeFiles/searching_array_parallel.dir/parallel_array.cpp.o CMakeFiles/searching_array_parallel.dir/__/utils.cpp.o -o searching_array_parallel  /usr/lib/gcc/x86_64-linux-gnu/11/libgomp.so /usr/lib/x86_64-linux-gnu/libpthread.a 

@@ -1,0 +1,1 @@
+/usr/bin/c++ -O3 -DNDEBUG CMakeFiles/mergesort_sequential.dir/sequential.cpp.o CMakeFiles/mergesort_sequential.dir/__/utils.cpp.o -o mergesort_sequential 

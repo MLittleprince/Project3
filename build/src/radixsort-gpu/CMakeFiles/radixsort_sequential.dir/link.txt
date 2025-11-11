@@ -1,0 +1,1 @@
+pgc++  -acc -O3 -DNDEBUG CMakeFiles/radixsort_sequential.dir/sequential.cpp.o CMakeFiles/radixsort_sequential.dir/__/utils.cpp.o -o radixsort_sequential 
